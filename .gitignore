@@ -77,3 +77,19 @@ build/
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Python
+backend/venv/
+backend/.venv/
+__pycache__/
+*.py[cod]
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
