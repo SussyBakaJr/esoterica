@@ -1,4 +1,4 @@
-
+import API_URL from '../api';
 import { useState, useMemo, useEffect } from 'react'
 
 import {
@@ -24,11 +24,9 @@ import {
 import Navbar from '../components/Navbar'
 
 import {
-  getRandomBackground,
+  getRandomHomeBackground,
   getRandomCollectionBackground,
 } from '../data/backgrounds'
-
-const API_URL = 'http://127.0.0.1:5000/api/entries'
 
 const collections = [
   {
@@ -167,7 +165,7 @@ function Collections() {
   const randomBackground = useMemo(() => {
     return selectedCollection
       ? getRandomCollectionBackground(selectedCollection)
-      : getRandomBackground()
+      : getRandomHomeBackground()
   }, [selectedCollection])
 
   // Fetch saved entries from SQLite when the component loads.

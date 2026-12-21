@@ -1,5 +1,5 @@
 
-const backgrounds = [
+const homeBackgrounds = [
   '/backgrounds/home_castle_bg.jpg',
   '/backgrounds/home_deer_bg.jpg',
   '/backgrounds/home_face_bg.jpg',
@@ -8,14 +8,57 @@ const backgrounds = [
   '/backgrounds/home_dance_bg.jpg',
 ]
 
-// Random backgrounds for Home and About
-export function getRandomBackground() {
-  return backgrounds[
-    Math.floor(Math.random() * backgrounds.length)
+const aboutBackgrounds = [
+  '/backgrounds/about1_bg.jpg',
+  '/backgrounds/about2_bg.jpg',
+  '/backgrounds/about3_bg.jpg',
+]
+
+export function getRandomHomeBackground() {
+  return homeBackgrounds[
+    Math.floor(Math.random() * homeBackgrounds.length)
   ]
 }
 
-// Random background pools for individual collections
+export function getRandomAboutBackground() {
+  return aboutBackgrounds[
+    Math.floor(Math.random() * aboutBackgrounds.length)
+  ]
+}
+
+// Main section backgrounds
+export const sectionBackgrounds = {
+  discoveries: [
+    '/backgrounds/discovery1_bg.jpg',
+    '/backgrounds/discovery2_bg.jpg',
+    '/backgrounds/discovery3_bg.jpg',
+  ],
+
+  knowledge: [
+    '/backgrounds/knowledge1_bg.jpg',
+    '/backgrounds/knowledge2_bg.jpg',
+    '/backgrounds/science1_bg.jpg',
+    '/backgrounds/science2_bg.jpg',
+    '/backgrounds/tech1_bg.jpg',
+    '/backgrounds/tech2_bg.jpg',
+    '/backgrounds/biology1_bg.jpg',
+    '/backgrounds/biology2_bg.jpg',
+    '/backgrounds/biology3_bg.jpg',
+  ],
+}
+
+// Random background for a main section
+export function getRandomSectionBackground(section) {
+  const images = sectionBackgrounds[section] || []
+
+  if (images.length === 0) return null
+
+  return images[
+    Math.floor(Math.random() * images.length)
+  ]
+}
+
+// Individual Collections category backgrounds
 export const collectionBackgrounds = {
   reading: [
     '/backgrounds/home_manhwa_bg.jpg',
@@ -57,23 +100,23 @@ export const collectionBackgrounds = {
     '/backgrounds/roblox2_bg.jpg',
     '/backgrounds/genshin_bg.jpg',
     '/backgrounds/wuwa_bg.jpg',
-    
   ],
 
   hobbies: [
     '/backgrounds/gardening_bg.jpg',
   ],
 
-  miscellaneous: [],
+  miscellaneous: [
+    '/backgrounds/mis1_bg.jpg',
+    '/backgrounds/mis2_bg.jpg',
+  ],
 }
 
-// Pick a random image from a particular collection
+// Random background for an individual Collections category
 export function getRandomCollectionBackground(category) {
   const images = collectionBackgrounds[category] || []
 
-  if (images.length === 0) {
-    return null
-  }
+  if (images.length === 0) return null
 
   return images[
     Math.floor(Math.random() * images.length)

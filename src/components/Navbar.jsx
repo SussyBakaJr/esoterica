@@ -13,7 +13,7 @@ function Navbar() {
         <Link to="/">Home</Link>
         <Link to="/collections">Collections</Link>
         <Link to="/discoveries">Discoveries</Link>
-        <Link to="/knowledge">Knowledge</Link>
+        <Link to="/knowledge">Athenaeum</Link>
         <Link to="/about">About</Link>
       </div>
 

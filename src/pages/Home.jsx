@@ -1,10 +1,10 @@
 
 import Navbar from '../components/Navbar'
-import { getRandomBackground } from '../data/backgrounds'
+import { getRandomHomeBackground } from '../data/backgrounds'
 import { Link } from 'react-router-dom'
 
 function Home() {
-  const randomBackground = getRandomBackground()
+  const randomBackground = getRandomHomeBackground()
 
   return (
     <main>
@@ -48,9 +48,9 @@ function Home() {
           And an unreasonable amount of other stuff for absolutely no reason at all.
         </p>
 
-        <a href="/collections" className="explore-link">
+        <Link to="/collections" className="explore-link">
           TAKE A LOOK AROUND ↗
-        </a>
+        </Link>
       </section>
     </main>
   )

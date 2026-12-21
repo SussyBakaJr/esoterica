@@ -1,9 +1,9 @@
 
 import Navbar from '../components/Navbar'
-import { getRandomBackground } from '../data/backgrounds'
+import { getRandomAboutBackground } from '../data/backgrounds'
 
 function About() {
-  const randomBackground = getRandomBackground()
+  const randomBackground = getRandomAboutBackground()
 
   return (
     <main>

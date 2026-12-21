@@ -1,4 +1,4 @@
-
+import API_URL from '../api';
 import { useEffect, useMemo, useState } from 'react'
 
 import {
@@ -16,9 +16,8 @@ import {
 } from 'lucide-react'
 
 import Navbar from '../components/Navbar'
-import { getRandomBackground } from '../data/backgrounds'
+import { getRandomSectionBackground } from '../data/backgrounds'
 
-const API_URL = 'http://127.0.0.1:5000/api/entries'
 
 const subjects = [
   {
@@ -183,7 +182,7 @@ function Knowledge() {
     (subject) => subject.id === selectedSubject
   )
 
-  const background = useMemo(() => getRandomBackground(), [])
+  const background = useMemo(() =>  getRandomSectionBackground('knowledge'), [])
 
   useEffect(() => {
     const fetchEntries = async () => {
